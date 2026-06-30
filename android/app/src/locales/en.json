@@ -1,0 +1,25 @@
+{
+  "settings": "Settings",
+  "always_on_display": "Always On Display",
+  "login": "Log In",
+  "logout": "Logout",
+  "language": "Language",
+  "english": "English",
+  "hindi": "Hindi",
+  "forwardMarket": "Forward Market",
+  "nextContract": "Next Contract",
+  "reconnecting": "Reconnecting to server…",
+  "whatsapp": "WhatsApp",
+  "more": "More",
+  "buy": "Buy",
+  "sell": "Sell",
+  "high": "High",
+  "low": "Low",
+  "open": "Open",
+  "close": "Close",
+  "volume": "Volume",
+  "precious_metal": "Precious Metal",
+"base_metal": "Base Metal",
+"energy": "Energy"
+  
+}
